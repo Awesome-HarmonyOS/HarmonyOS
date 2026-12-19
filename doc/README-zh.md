@@ -106,6 +106,9 @@
 #### IDE
 - [LiteOS IDE][Huawei LiteOS Studio](https://static.huaweicloud.com/upload/files/sdk/LiteOS_IDE.zip)
 
+#### Go 工具链
+- [ohos-go](https://github.com/sysit/ohos-go) - 基于 go1.27.5 的 Go 工具链 fork，把 OpenHarmony / HarmonyOS 加成受支持的 GOOS=openharmony（arm64 / amd64），支持 cgo 与 c-shared。
+
 ## 6. 社区
 - [常见问题和解答](../community/questions.md)
 

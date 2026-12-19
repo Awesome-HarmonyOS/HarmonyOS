@@ -108,6 +108,9 @@ HarmonyOS relies on multi-terminal development IDE, multi-language unified compi
 #### IDE
 - [LiteOS IDE][Huawei LiteOS Studio](https://static.huaweicloud.com/upload/files/sdk/LiteOS_IDE.zip)
 
+#### Go toolchain
+- [ohos-go](https://github.com/sysit/ohos-go) - Go toolchain fork (based on go1.27.5) with OpenHarmony / HarmonyOS support: GOOS=openharmony (arm64 / amd64), cgo and c-shared builds.
+
 ## 6. Community
 - [Questions]
 
